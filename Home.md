@@ -38,5 +38,6 @@ Welcome to the java-spring-learnings wiki!
 		- 
 
 Effective Spring
+
 	1. Always try to make constructors private.
 	2. Mention "@Autowired" annotation for constructor injection (even if it is not required for Spring 4.3 and above	)
